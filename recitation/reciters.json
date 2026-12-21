@@ -1,10 +1,14 @@
 {
-  "version": 1,
+  "version": 2,
   "default": "parhizgar",
   "reciters": [
     {
       "id": "parhizgar",
-      "name": { "fa": "شهریار پرهیزگار", "ar": "شهريار پرهيزگار", "en": "Shahriar Parhizgar" },
+      "name": {
+        "fa": "شهریار پرهیزگار",
+        "ar": "شهريار پرهيزگار",
+        "en": "Shahriar Parhizgar"
+      },
       "style": "murattal",
       "group": "iran",
       "layout": "aya",
@@ -16,7 +20,11 @@
     },
     {
       "id": "aghaei",
-      "name": { "fa": "معتز آقایی", "ar": "معتز آقائي", "en": "Moataz Aghaei" },
+      "name": {
+        "fa": "معتز آقایی",
+        "ar": "معتز آقائي",
+        "en": "Moataz Aghaei"
+      },
       "style": "murattal",
       "group": "iran",
       "layout": "sura",
@@ -27,7 +35,11 @@
     },
     {
       "id": "mansouri",
-      "name": { "fa": "کریم منصوری", "ar": "كريم منصوري", "en": "Karim Mansouri" },
+      "name": {
+        "fa": "کریم منصوری",
+        "ar": "كريم منصوري",
+        "en": "Karim Mansouri"
+      },
       "style": "murattal",
       "group": "iran",
       "layout": "sura",
@@ -37,19 +49,12 @@
       "sourceUrl": "https://midad.com/collection/465759"
     },
     {
-      "id": "mansouri-mujawwad",
-      "name": { "fa": "کریم منصوری", "ar": "كريم منصوري", "en": "Karim Mansouri" },
-      "style": "mujawwad",
-      "group": "iran",
-      "layout": "sura",
-      "url": "https://github.com/mohsen-khalili/angel-data/releases/download/audio-mansouri-mujawwad/{sura}.mp3",
-      "kbps": 128,
-      "source": "مداد",
-      "sourceUrl": "https://midad.com/collection/464609"
-    },
-    {
       "id": "shakernejad",
-      "name": { "fa": "حامد شاکرنژاد", "ar": "حامد شاكرنجاد", "en": "Hamed Shakernejad" },
+      "name": {
+        "fa": "حامد شاکرنژاد",
+        "ar": "حامد شاكرنجاد",
+        "en": "Hamed Shakernejad"
+      },
       "style": "murattal",
       "group": "iran",
       "layout": "sura",
@@ -60,7 +65,11 @@
     },
     {
       "id": "abdulbasit",
-      "name": { "fa": "عبدالباسط عبدالصمد", "ar": "عبد الباسط عبد الصمد", "en": "Abdul Basit Abdul Samad" },
+      "name": {
+        "fa": "عبدالباسط عبدالصمد",
+        "ar": "عبد الباسط عبد الصمد",
+        "en": "Abdul Basit Abdul Samad"
+      },
       "style": "murattal",
       "group": "arab",
       "layout": "sura",
@@ -72,7 +81,11 @@
     },
     {
       "id": "abdulbasit-mujawwad",
-      "name": { "fa": "عبدالباسط عبدالصمد", "ar": "عبد الباسط عبد الصمد", "en": "Abdul Basit Abdul Samad" },
+      "name": {
+        "fa": "عبدالباسط عبدالصمد",
+        "ar": "عبد الباسط عبد الصمد",
+        "en": "Abdul Basit Abdul Samad"
+      },
       "style": "mujawwad",
       "group": "arab",
       "layout": "sura",
@@ -84,7 +97,11 @@
     },
     {
       "id": "minshawi",
-      "name": { "fa": "محمدصدیق منشاوی", "ar": "محمد صديق المنشاوي", "en": "Mohamed Siddiq al-Minshawi" },
+      "name": {
+        "fa": "محمدصدیق منشاوی",
+        "ar": "محمد صديق المنشاوي",
+        "en": "Mohamed Siddiq al-Minshawi"
+      },
       "style": "murattal",
       "group": "arab",
       "layout": "sura",
@@ -96,7 +113,11 @@
     },
     {
       "id": "minshawi-mujawwad",
-      "name": { "fa": "محمدصدیق منشاوی", "ar": "محمد صديق المنشاوي", "en": "Mohamed Siddiq al-Minshawi" },
+      "name": {
+        "fa": "محمدصدیق منشاوی",
+        "ar": "محمد صديق المنشاوي",
+        "en": "Mohamed Siddiq al-Minshawi"
+      },
       "style": "mujawwad",
       "group": "arab",
       "layout": "sura",
@@ -108,7 +129,11 @@
     },
     {
       "id": "husary",
-      "name": { "fa": "محمود خلیل حصری", "ar": "محمود خليل الحصري", "en": "Mahmoud Khalil al-Husary" },
+      "name": {
+        "fa": "محمود خلیل حصری",
+        "ar": "محمود خليل الحصري",
+        "en": "Mahmoud Khalil al-Husary"
+      },
       "style": "murattal",
       "group": "arab",
       "layout": "sura",
@@ -120,7 +145,11 @@
     },
     {
       "id": "husary-mujawwad",
-      "name": { "fa": "محمود خلیل حصری", "ar": "محمود خليل الحصري", "en": "Mahmoud Khalil al-Husary" },
+      "name": {
+        "fa": "محمود خلیل حصری",
+        "ar": "محمود خليل الحصري",
+        "en": "Mahmoud Khalil al-Husary"
+      },
       "style": "mujawwad",
       "group": "arab",
       "layout": "sura",
@@ -132,7 +161,11 @@
     },
     {
       "id": "mustafa-ismail",
-      "name": { "fa": "مصطفی اسماعیل", "ar": "مصطفى إسماعيل", "en": "Mustafa Ismail" },
+      "name": {
+        "fa": "مصطفی اسماعیل",
+        "ar": "مصطفى إسماعيل",
+        "en": "Mustafa Ismail"
+      },
       "style": "murattal",
       "group": "arab",
       "layout": "sura",
@@ -144,7 +177,11 @@
     },
     {
       "id": "mustafa-ismail-mujawwad",
-      "name": { "fa": "مصطفی اسماعیل", "ar": "مصطفى إسماعيل", "en": "Mustafa Ismail" },
+      "name": {
+        "fa": "مصطفی اسماعیل",
+        "ar": "مصطفى إسماعيل",
+        "en": "Mustafa Ismail"
+      },
       "style": "mujawwad",
       "group": "arab",
       "layout": "sura",
@@ -156,7 +193,11 @@
     },
     {
       "id": "tablawi",
-      "name": { "fa": "محمد طبلاوی", "ar": "محمد الطبلاوي", "en": "Mohamed al-Tablawi" },
+      "name": {
+        "fa": "محمد طبلاوی",
+        "ar": "محمد الطبلاوي",
+        "en": "Mohamed al-Tablawi"
+      },
       "style": "murattal",
       "group": "arab",
       "layout": "sura",
@@ -168,7 +209,11 @@
     },
     {
       "id": "banna",
-      "name": { "fa": "محمود علی البنا", "ar": "محمود علي البنا", "en": "Mahmoud Ali al-Banna" },
+      "name": {
+        "fa": "محمود علی البنا",
+        "ar": "محمود علي البنا",
+        "en": "Mahmoud Ali al-Banna"
+      },
       "style": "murattal",
       "group": "arab",
       "layout": "sura",
