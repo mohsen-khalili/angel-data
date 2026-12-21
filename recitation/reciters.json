@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "default": "parhizgar",
+  "reciters": [
+    {
+      "id": "parhizgar",
+      "name": { "fa": "شهریار پرهیزگار", "ar": "شهريار پرهيزگار", "en": "Shahriar Parhizgar" },
+      "style": "murattal",
+      "group": "iran",
+      "layout": "aya",
+      "url": "https://everyayah.com/data/Parhizgar_48kbps/{sura}{aya}.mp3",
+      "fallback": "https://tanzil.net/res/audio/parhizgar/{sura}{aya}.mp3",
+      "kbps": 48,
+      "source": "EveryAyah",
+      "sourceUrl": "https://everyayah.com/"
+    },
+    {
+      "id": "aghaei",
+      "name": { "fa": "معتز آقایی", "ar": "معتز آقائي", "en": "Moataz Aghaei" },
+      "style": "murattal",
+      "group": "iran",
+      "layout": "sura",
+      "url": "https://github.com/mohsen-khalili/angel-data/releases/download/audio-aghaei-murattal/{sura}.mp3",
+      "kbps": 128,
+      "source": "مداد",
+      "sourceUrl": "https://midad.com/collection/465867"
+    },
+    {
+      "id": "mansouri",
+      "name": { "fa": "کریم منصوری", "ar": "كريم منصوري", "en": "Karim Mansouri" },
+      "style": "murattal",
+      "group": "iran",
+      "layout": "sura",
+      "url": "https://github.com/mohsen-khalili/angel-data/releases/download/audio-mansouri-murattal/{sura}.mp3",
+      "kbps": 64,
+      "source": "مداد",
+      "sourceUrl": "https://midad.com/collection/465759"
+    },
+    {
+      "id": "mansouri-mujawwad",
+      "name": { "fa": "کریم منصوری", "ar": "كريم منصوري", "en": "Karim Mansouri" },
+      "style": "mujawwad",
+      "group": "iran",
+      "layout": "sura",
+      "url": "https://github.com/mohsen-khalili/angel-data/releases/download/audio-mansouri-mujawwad/{sura}.mp3",
+      "kbps": 128,
+      "source": "مداد",
+      "sourceUrl": "https://midad.com/collection/464609"
+    },
+    {
+      "id": "shakernejad",
+      "name": { "fa": "حامد شاکرنژاد", "ar": "حامد شاكرنجاد", "en": "Hamed Shakernejad" },
+      "style": "murattal",
+      "group": "iran",
+      "layout": "sura",
+      "url": "https://github.com/mohsen-khalili/angel-data/releases/download/audio-shakernejad-murattal/{sura}.mp3",
+      "kbps": 32,
+      "source": "مداد",
+      "sourceUrl": "https://midad.com/collection/465699"
+    },
+    {
+      "id": "abdulbasit",
+      "name": { "fa": "عبدالباسط عبدالصمد", "ar": "عبد الباسط عبد الصمد", "en": "Abdul Basit Abdul Samad" },
+      "style": "murattal",
+      "group": "arab",
+      "layout": "sura",
+      "url": "https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r3/{sura}.mp3",
+      "timing": "https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read=53",
+      "kbps": 128,
+      "source": "mp3quran.net",
+      "sourceUrl": "https://mp3quran.net/"
+    },
+    {
+      "id": "abdulbasit-mujawwad",
+      "name": { "fa": "عبدالباسط عبدالصمد", "ar": "عبد الباسط عبد الصمد", "en": "Abdul Basit Abdul Samad" },
+      "style": "mujawwad",
+      "group": "arab",
+      "layout": "sura",
+      "url": "https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r1/{sura}.mp3",
+      "timing": "https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read=51",
+      "kbps": 128,
+      "source": "mp3quran.net",
+      "sourceUrl": "https://mp3quran.net/"
+    },
+    {
+      "id": "minshawi",
+      "name": { "fa": "محمدصدیق منشاوی", "ar": "محمد صديق المنشاوي", "en": "Mohamed Siddiq al-Minshawi" },
+      "style": "murattal",
+      "group": "arab",
+      "layout": "sura",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r1/{sura}.mp3",
+      "timing": "https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read=112",
+      "kbps": 128,
+      "source": "mp3quran.net",
+      "sourceUrl": "https://mp3quran.net/"
+    },
+    {
+      "id": "minshawi-mujawwad",
+      "name": { "fa": "محمدصدیق منشاوی", "ar": "محمد صديق المنشاوي", "en": "Mohamed Siddiq al-Minshawi" },
+      "style": "mujawwad",
+      "group": "arab",
+      "layout": "sura",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r2/{sura}.mp3",
+      "timing": "https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read=113",
+      "kbps": 128,
+      "source": "mp3quran.net",
+      "sourceUrl": "https://mp3quran.net/"
+    },
+    {
+      "id": "husary",
+      "name": { "fa": "محمود خلیل حصری", "ar": "محمود خليل الحصري", "en": "Mahmoud Khalil al-Husary" },
+      "style": "murattal",
+      "group": "arab",
+      "layout": "sura",
+      "url": "https://cdn.mp3quran.net/audio/mahmoud-husary/r1/{sura}.mp3",
+      "timing": "https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read=118",
+      "kbps": 128,
+      "source": "mp3quran.net",
+      "sourceUrl": "https://mp3quran.net/"
+    },
+    {
+      "id": "husary-mujawwad",
+      "name": { "fa": "محمود خلیل حصری", "ar": "محمود خليل الحصري", "en": "Mahmoud Khalil al-Husary" },
+      "style": "mujawwad",
+      "group": "arab",
+      "layout": "sura",
+      "url": "https://cdn.mp3quran.net/audio/mahmoud-husary/r2/{sura}.mp3",
+      "timing": "https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read=119",
+      "kbps": 128,
+      "source": "mp3quran.net",
+      "sourceUrl": "https://mp3quran.net/"
+    },
+    {
+      "id": "mustafa-ismail",
+      "name": { "fa": "مصطفی اسماعیل", "ar": "مصطفى إسماعيل", "en": "Mustafa Ismail" },
+      "style": "murattal",
+      "group": "arab",
+      "layout": "sura",
+      "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/{sura}.mp3",
+      "timing": "https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read=125",
+      "kbps": 128,
+      "source": "mp3quran.net",
+      "sourceUrl": "https://mp3quran.net/"
+    },
+    {
+      "id": "mustafa-ismail-mujawwad",
+      "name": { "fa": "مصطفی اسماعیل", "ar": "مصطفى إسماعيل", "en": "Mustafa Ismail" },
+      "style": "mujawwad",
+      "group": "arab",
+      "layout": "sura",
+      "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r2/{sura}.mp3",
+      "timing": "https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read=288",
+      "kbps": 128,
+      "source": "mp3quran.net",
+      "sourceUrl": "https://mp3quran.net/"
+    },
+    {
+      "id": "tablawi",
+      "name": { "fa": "محمد طبلاوی", "ar": "محمد الطبلاوي", "en": "Mohamed al-Tablawi" },
+      "style": "murattal",
+      "group": "arab",
+      "layout": "sura",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-tablawi/r1/{sura}.mp3",
+      "timing": "https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read=106",
+      "kbps": 128,
+      "source": "mp3quran.net",
+      "sourceUrl": "https://mp3quran.net/"
+    },
+    {
+      "id": "banna",
+      "name": { "fa": "محمود علی البنا", "ar": "محمود علي البنا", "en": "Mahmoud Ali al-Banna" },
+      "style": "murattal",
+      "group": "arab",
+      "layout": "sura",
+      "url": "https://cdn.mp3quran.net/audio/mahmoud-banna/r1/{sura}.mp3",
+      "timing": "https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read=121",
+      "kbps": 128,
+      "source": "mp3quran.net",
+      "sourceUrl": "https://mp3quran.net/"
+    }
+  ]
+}
